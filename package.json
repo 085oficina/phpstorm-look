@@ -1,0 +1,444 @@
+{
+  "name": "phpstorm-look",
+  "displayName": "PhpStorm Look (inspirado no PhpStorm, não oficial)",
+  "description": "Tema, ícones, atalhos e comportamento inspirados no PhpStorm New UI. Extensão não oficial, sem ligação com a JetBrains.",
+  "version": "1.0.0",
+  "publisher": "GabrielCordeiro",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/GabrielCordeiroBarrosoTeles/phpstorm-look.git"
+  },
+  "bugs": {
+    "url": "https://github.com/GabrielCordeiroBarrosoTeles/phpstorm-look/issues"
+  },
+  "homepage": "https://github.com/GabrielCordeiroBarrosoTeles/phpstorm-look#readme",
+  "sponsor": {
+    "url": "https://github.com/sponsors/GabrielCordeiroBarrosoTeles"
+  },
+  "icon": "media/icon.png",
+  "galleryBanner": {
+    "color": "#1E1F22",
+    "theme": "dark"
+  },
+  "engines": {
+    "vscode": "^1.146.0"
+  },
+  "categories": [
+    "Themes",
+    "Keymaps",
+    "Other"
+  ],
+  "keywords": [
+    "phpstorm",
+    "jetbrains",
+    "new ui",
+    "keymap",
+    "theme",
+    "icons",
+    "php",
+    "laravel"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "themes": [
+      {
+        "id": "phpstorm-look-dark",
+        "label": "PhpStorm Look Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/phpstorm-dark-color-theme.json"
+      },
+      {
+        "id": "phpstorm-look-light",
+        "label": "PhpStorm Look Light",
+        "uiTheme": "vs",
+        "path": "./themes/phpstorm-light-color-theme.json"
+      }
+    ],
+    "iconThemes": [
+      {
+        "id": "phpstorm-look-icons",
+        "label": "PhpStorm Look Icons",
+        "path": "./icons/file/phpstorm-look-icon-theme.json"
+      }
+    ],
+    "productIconThemes": [
+      {
+        "id": "phpstorm-look-product-icons",
+        "label": "PhpStorm Look Product Icons",
+        "path": "./icons/product/phpstorm-look-product-icon-theme.json"
+      }
+    ],
+    "grammars": [
+      {
+        "scopeName": "text.blade.phpstorm-look.injection",
+        "path": "./syntaxes/blade.injection.json",
+        "injectTo": [
+          "text.html.php"
+        ]
+      }
+    ],
+    "commands": [
+      {
+        "command": "phpstormLook.applyAll",
+        "title": "Aplicar tudo",
+        "category": "PhpStorm Look"
+      },
+      {
+        "command": "phpstormLook.restore",
+        "title": "Restaurar",
+        "category": "PhpStorm Look"
+      },
+      {
+        "command": "phpstormLook.checkFont",
+        "title": "Verificar fonte JetBrains Mono",
+        "category": "PhpStorm Look"
+      },
+      {
+        "command": "phpstormLook.openWelcome",
+        "title": "Abrir guia de boas-vindas",
+        "category": "PhpStorm Look"
+      }
+    ],
+    "configuration": {
+      "title": "PhpStorm Look",
+      "properties": {
+        "phpstormLook.keymap.vcsShortcuts": {
+          "type": "boolean",
+          "default": true,
+          "markdownDescription": "Ativa `Cmd+K` / `Ctrl+K` (commit), `Cmd+Shift+K` / `Ctrl+Shift+K` (push) e `Cmd+T` / `Ctrl+T` (pull). Desligue para recuperar os acordes `Cmd+K …` do VS Code."
+        },
+        "phpstormLook.onboarding.checkFont": {
+          "type": "boolean",
+          "default": true,
+          "description": "Avisa ao iniciar quando a fonte JetBrains Mono não está instalada."
+        }
+      }
+    },
+    "configurationDefaults": {
+      "editor.fontFamily": "'JetBrains Mono', Menlo, Monaco, Consolas, 'Courier New', monospace",
+      "editor.fontLigatures": true,
+      "editor.fontSize": 13,
+      "editor.lineHeight": 1.5,
+      "editor.multiCursorModifier": "alt",
+      "editor.minimap.enabled": false,
+      "editor.renderLineHighlight": "all",
+      "editor.guides.indentation": true,
+      "editor.guides.highlightActiveIndentation": false,
+      "editor.guides.bracketPairs": false,
+      "editor.stickyScroll.enabled": true,
+      "editor.formatOnSave": false,
+      "breadcrumbs.enabled": true,
+      "workbench.tree.indent": 16,
+      "workbench.tree.renderIndentGuides": "none",
+      "explorer.compactFolders": false,
+      "files.autoSave": "onFocusChange"
+    },
+    "keybindings": [
+      {
+        "command": "workbench.action.quickOpen",
+        "key": "shift shift",
+        "when": "!inQuickOpen"
+      },
+      {
+        "command": "workbench.action.showCommands",
+        "key": "ctrl+shift+a",
+        "mac": "cmd+shift+a",
+        "when": "!terminalFocus"
+      },
+      {
+        "command": "workbench.action.showAllSymbols",
+        "key": "ctrl+n",
+        "mac": "cmd+o",
+        "when": "!terminalFocus"
+      },
+      {
+        "command": "workbench.action.quickOpen",
+        "key": "ctrl+shift+n",
+        "mac": "cmd+shift+o",
+        "when": "!terminalFocus"
+      },
+      {
+        "command": "workbench.action.quickOpen",
+        "key": "ctrl+e",
+        "mac": "cmd+e",
+        "when": "!terminalFocus"
+      },
+      {
+        "command": "editor.action.revealDefinition",
+        "key": "ctrl+b",
+        "mac": "cmd+b",
+        "when": "editorHasDefinitionProvider && editorTextFocus"
+      },
+      {
+        "command": "editor.action.goToImplementation",
+        "key": "ctrl+alt+b",
+        "mac": "cmd+alt+b",
+        "when": "editorHasImplementationProvider && editorTextFocus"
+      },
+      {
+        "command": "references-view.findReferences",
+        "key": "alt+f7",
+        "when": "editorHasReferenceProvider && editorTextFocus"
+      },
+      {
+        "command": "editor.action.rename",
+        "key": "shift+f6",
+        "when": "editorHasRenameProvider && editorTextFocus && !editorReadonly"
+      },
+      {
+        "command": "renameFile",
+        "key": "shift+f6",
+        "when": "filesExplorerFocus && foldersViewVisible && !explorerResourceIsRoot && !explorerResourceReadonly && !inputFocus"
+      },
+      {
+        "command": "editor.action.copyLinesDownAction",
+        "key": "ctrl+d",
+        "mac": "cmd+d",
+        "when": "editorTextFocus && !editorReadonly"
+      },
+      {
+        "command": "editor.action.addSelectionToNextFindMatch",
+        "key": "alt+j",
+        "mac": "ctrl+g",
+        "when": "editorFocus"
+      },
+      {
+        "command": "workbench.action.gotoLine",
+        "mac": "cmd+l",
+        "when": "!terminalFocus"
+      },
+      {
+        "command": "editor.action.deleteLines",
+        "key": "ctrl+y",
+        "mac": "cmd+backspace",
+        "when": "editorTextFocus && !editorReadonly"
+      },
+      {
+        "command": "editor.action.commentLine",
+        "key": "ctrl+/",
+        "mac": "cmd+/",
+        "when": "editorTextFocus && !editorReadonly"
+      },
+      {
+        "command": "editor.action.blockComment",
+        "key": "ctrl+shift+/",
+        "mac": "cmd+alt+/",
+        "when": "editorTextFocus && !editorReadonly"
+      },
+      {
+        "command": "editor.action.formatDocument",
+        "key": "ctrl+alt+l",
+        "mac": "cmd+alt+l",
+        "when": "editorHasDocumentFormattingProvider && editorTextFocus && !editorReadonly && !editorHasSelection"
+      },
+      {
+        "command": "editor.action.formatSelection",
+        "key": "ctrl+alt+l",
+        "mac": "cmd+alt+l",
+        "when": "editorHasDocumentSelectionFormattingProvider && editorHasSelection && editorTextFocus && !editorReadonly"
+      },
+      {
+        "command": "editor.action.organizeImports",
+        "key": "ctrl+alt+o",
+        "mac": "ctrl+alt+o",
+        "when": "editorTextFocus && !editorReadonly"
+      },
+      {
+        "command": "editor.action.quickFix",
+        "key": "alt+enter",
+        "when": "editorHasCodeActionsProvider && editorTextFocus && !editorReadonly"
+      },
+      {
+        "command": "editor.action.sourceAction",
+        "key": "alt+insert",
+        "mac": "cmd+n",
+        "when": "editorHasCodeActionsProvider && editorTextFocus && !editorReadonly"
+      },
+      {
+        "command": "explorer.newFile",
+        "key": "alt+insert",
+        "mac": "cmd+n",
+        "when": "filesExplorerFocus && foldersViewVisible && !explorerResourceReadonly && !inputFocus"
+      },
+      {
+        "command": "workbench.action.gotoSymbol",
+        "key": "ctrl+f12",
+        "mac": "cmd+f12",
+        "when": "!terminalFocus"
+      },
+      {
+        "command": "workbench.action.closeSidebar",
+        "key": "alt+1",
+        "mac": "cmd+1",
+        "when": "sideBarVisible && sideBarFocus && activeViewlet == 'workbench.view.explorer'"
+      },
+      {
+        "command": "workbench.view.explorer",
+        "key": "alt+1",
+        "mac": "cmd+1",
+        "when": "!sideBarVisible || !sideBarFocus || activeViewlet != 'workbench.view.explorer'"
+      },
+      {
+        "command": "workbench.action.terminal.toggleTerminal",
+        "key": "alt+f12"
+      },
+      {
+        "command": "workbench.view.scm",
+        "key": "ctrl+k",
+        "mac": "cmd+k",
+        "when": "config.phpstormLook.keymap.vcsShortcuts && !terminalFocus"
+      },
+      {
+        "command": "git.push",
+        "key": "ctrl+shift+k",
+        "mac": "cmd+shift+k",
+        "when": "config.phpstormLook.keymap.vcsShortcuts && config.git.enabled && !terminalFocus"
+      },
+      {
+        "command": "git.pull",
+        "key": "ctrl+t",
+        "mac": "cmd+t",
+        "when": "config.phpstormLook.keymap.vcsShortcuts && config.git.enabled && !terminalFocus"
+      },
+      {
+        "command": "workbench.action.debug.run",
+        "key": "shift+f10",
+        "mac": "ctrl+r",
+        "when": "!terminalFocus && !inDebugMode"
+      },
+      {
+        "command": "workbench.action.debug.start",
+        "key": "shift+f9",
+        "mac": "ctrl+d",
+        "when": "!terminalFocus && !inDebugMode"
+      },
+      {
+        "command": "workbench.action.findInFiles",
+        "key": "ctrl+shift+f",
+        "mac": "cmd+shift+f",
+        "when": "!terminalFocus"
+      },
+      {
+        "command": "workbench.action.replaceInFiles",
+        "key": "ctrl+shift+r",
+        "mac": "cmd+shift+r",
+        "when": "!terminalFocus"
+      },
+      {
+        "command": "editor.action.smartSelect.expand",
+        "key": "alt+up",
+        "when": "editorTextFocus"
+      },
+      {
+        "command": "editor.action.smartSelect.shrink",
+        "key": "alt+down",
+        "when": "editorTextFocus"
+      },
+      {
+        "command": "editor.action.moveLinesUpAction",
+        "key": "ctrl+shift+up",
+        "mac": "cmd+shift+up",
+        "when": "editorTextFocus && !editorReadonly"
+      },
+      {
+        "command": "editor.action.moveLinesDownAction",
+        "key": "ctrl+shift+down",
+        "mac": "cmd+shift+down",
+        "when": "editorTextFocus && !editorReadonly"
+      },
+      {
+        "command": "editor.action.moveLinesUpAction",
+        "key": "alt+shift+up",
+        "when": "editorTextFocus && !editorReadonly"
+      },
+      {
+        "command": "editor.action.moveLinesDownAction",
+        "key": "alt+shift+down",
+        "when": "editorTextFocus && !editorReadonly"
+      }
+    ],
+    "walkthroughs": [
+      {
+        "id": "welcome",
+        "title": "PhpStorm Look: primeiros passos",
+        "description": "Deixe o VS Code com cara, atalhos e comportamento do PhpStorm.",
+        "steps": [
+          {
+            "id": "apply",
+            "title": "Aplicar o visual",
+            "description": "Ativa o color theme, os ícones de arquivo e os ícones da interface de uma vez. Dá para desfazer depois.\n[Aplicar visual](command:phpstormLook.applyAll)\n[Restaurar o anterior](command:phpstormLook.restore)",
+            "media": {
+              "image": "media/screenshot-dark.png",
+              "altText": "VS Code com o tema PhpStorm Look Dark"
+            },
+            "completionEvents": [
+              "onCommand:phpstormLook.applyAll"
+            ]
+          },
+          {
+            "id": "font",
+            "title": "Instalar a fonte JetBrains Mono",
+            "description": "O editor já vem configurado com JetBrains Mono, 13px e altura de linha 1.5. Sem a fonte instalada ele usa Menlo ou Consolas.\n[Verificar fonte](command:phpstormLook.checkFont)",
+            "media": {
+              "markdown": "media/walkthrough/font.md"
+            },
+            "completionEvents": [
+              "onCommand:phpstormLook.checkFont"
+            ]
+          },
+          {
+            "id": "php",
+            "title": "Extensões de PHP",
+            "description": "Intelephense dá autocomplete, navegação e refactor de PHP. PHP Debug conecta no Xdebug.\n[Ver Intelephense](command:extension.open?%22bmewburn.vscode-intelephense-client%22)\n[Ver PHP Debug](command:extension.open?%22xdebug.php-debug%22)",
+            "media": {
+              "markdown": "media/walkthrough/php.md"
+            },
+            "completionEvents": [
+              "extensionInstalled:bmewburn.vscode-intelephense-client"
+            ]
+          },
+          {
+            "id": "keymap",
+            "title": "Atalhos do PhpStorm",
+            "description": "Shift Shift, Cmd+B, Alt+Enter, Cmd+Alt+L e os outros já estão ativos.\n[Ver atalhos no VS Code](command:workbench.action.openGlobalKeybindings?%22phpstormLook%22)",
+            "media": {
+              "markdown": "media/walkthrough/keymap.md"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "build:themes": "node scripts/build-themes.mjs",
+    "build:file-icons": "node scripts/build-file-icons.mjs",
+    "build:product-icons": ".venv/bin/python scripts/build-product-icons.py",
+    "build:assets": "npm run build:themes && npm run build:file-icons && npm run build:product-icons",
+    "pretest": "npm run compile && npm run lint",
+    "lint": "eslint src",
+    "test": "vscode-test",
+    "package": "vsce package"
+  },
+  "devDependencies": {
+    "@types/mocha": "^10.0.10",
+    "@types/node": "24.x",
+    "@types/vscode": "^1.146.0",
+    "@vscode/test-cli": "^0.0.15",
+    "@vscode/test-electron": "^3.0.0",
+    "@vscode/vsce": "^3.6.0",
+    "eslint": "^10.5.0",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.61.1"
+  },
+  "overrides": {
+    "diff": "^8.0.4",
+    "serialize-javascript": "^7.0.6"
+  }
+}

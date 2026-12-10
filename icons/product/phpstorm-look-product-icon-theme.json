@@ -1,0 +1,257 @@
+{
+  "fonts": [
+    {
+      "id": "phpstorm-look-product",
+      "src": [
+        {
+          "path": "./phpstorm-look-product-icons.woff",
+          "format": "woff"
+        }
+      ],
+      "weight": "normal",
+      "style": "normal"
+    }
+  ],
+  "iconDefinitions": {
+    "account": {
+      "fontCharacter": "\\E001"
+    },
+    "add": {
+      "fontCharacter": "\\E002"
+    },
+    "arrow-down": {
+      "fontCharacter": "\\E003"
+    },
+    "arrow-left": {
+      "fontCharacter": "\\E004"
+    },
+    "arrow-right": {
+      "fontCharacter": "\\E005"
+    },
+    "arrow-up": {
+      "fontCharacter": "\\E006"
+    },
+    "beaker": {
+      "fontCharacter": "\\E007"
+    },
+    "bell-dot": {
+      "fontCharacter": "\\E008"
+    },
+    "bell": {
+      "fontCharacter": "\\E009"
+    },
+    "bookmark": {
+      "fontCharacter": "\\E00A"
+    },
+    "case-sensitive": {
+      "fontCharacter": "\\E00B"
+    },
+    "check": {
+      "fontCharacter": "\\E00C"
+    },
+    "chevron-down": {
+      "fontCharacter": "\\E00D"
+    },
+    "chevron-left": {
+      "fontCharacter": "\\E00E"
+    },
+    "chevron-right": {
+      "fontCharacter": "\\E00F"
+    },
+    "chevron-up": {
+      "fontCharacter": "\\E010"
+    },
+    "clear-all": {
+      "fontCharacter": "\\E011"
+    },
+    "close": {
+      "fontCharacter": "\\E012"
+    },
+    "collapse-all": {
+      "fontCharacter": "\\E013"
+    },
+    "copy": {
+      "fontCharacter": "\\E014"
+    },
+    "debug-alt": {
+      "fontCharacter": "\\E015"
+    },
+    "debug-continue": {
+      "fontCharacter": "\\E016"
+    },
+    "debug-pause": {
+      "fontCharacter": "\\E017"
+    },
+    "debug-restart": {
+      "fontCharacter": "\\E018"
+    },
+    "debug-start": {
+      "fontCharacter": "\\E019"
+    },
+    "debug-step-into": {
+      "fontCharacter": "\\E01A"
+    },
+    "debug-step-out": {
+      "fontCharacter": "\\E01B"
+    },
+    "debug-step-over": {
+      "fontCharacter": "\\E01C"
+    },
+    "debug-stop": {
+      "fontCharacter": "\\E01D"
+    },
+    "debug": {
+      "fontCharacter": "\\E01E"
+    },
+    "edit": {
+      "fontCharacter": "\\E01F"
+    },
+    "ellipsis": {
+      "fontCharacter": "\\E020"
+    },
+    "error": {
+      "fontCharacter": "\\E021"
+    },
+    "expand-all": {
+      "fontCharacter": "\\E022"
+    },
+    "extensions": {
+      "fontCharacter": "\\E023"
+    },
+    "file": {
+      "fontCharacter": "\\E024"
+    },
+    "files": {
+      "fontCharacter": "\\E025"
+    },
+    "filter": {
+      "fontCharacter": "\\E026"
+    },
+    "folder-opened": {
+      "fontCharacter": "\\E027"
+    },
+    "folder": {
+      "fontCharacter": "\\E028"
+    },
+    "gear": {
+      "fontCharacter": "\\E029"
+    },
+    "git-commit": {
+      "fontCharacter": "\\E02A"
+    },
+    "git-pull-request": {
+      "fontCharacter": "\\E02B"
+    },
+    "go-to-file": {
+      "fontCharacter": "\\E02C"
+    },
+    "history": {
+      "fontCharacter": "\\E02D"
+    },
+    "info": {
+      "fontCharacter": "\\E02E"
+    },
+    "kebab-vertical": {
+      "fontCharacter": "\\E02F"
+    },
+    "layout-panel-off": {
+      "fontCharacter": "\\E030"
+    },
+    "layout-panel": {
+      "fontCharacter": "\\E031"
+    },
+    "layout-sidebar-left-off": {
+      "fontCharacter": "\\E032"
+    },
+    "layout-sidebar-left": {
+      "fontCharacter": "\\E033"
+    },
+    "layout-sidebar-right-off": {
+      "fontCharacter": "\\E034"
+    },
+    "layout-sidebar-right": {
+      "fontCharacter": "\\E035"
+    },
+    "list-flat": {
+      "fontCharacter": "\\E036"
+    },
+    "list-tree": {
+      "fontCharacter": "\\E037"
+    },
+    "menu": {
+      "fontCharacter": "\\E038"
+    },
+    "new-file": {
+      "fontCharacter": "\\E039"
+    },
+    "new-folder": {
+      "fontCharacter": "\\E03A"
+    },
+    "output": {
+      "fontCharacter": "\\E03B"
+    },
+    "pin": {
+      "fontCharacter": "\\E03C"
+    },
+    "pinned": {
+      "fontCharacter": "\\E03D"
+    },
+    "play": {
+      "fontCharacter": "\\E03E"
+    },
+    "refresh": {
+      "fontCharacter": "\\E03F"
+    },
+    "regex": {
+      "fontCharacter": "\\E040"
+    },
+    "remote": {
+      "fontCharacter": "\\E041"
+    },
+    "remove": {
+      "fontCharacter": "\\E042"
+    },
+    "replace-all": {
+      "fontCharacter": "\\E043"
+    },
+    "replace": {
+      "fontCharacter": "\\E044"
+    },
+    "run": {
+      "fontCharacter": "\\E045"
+    },
+    "search": {
+      "fontCharacter": "\\E046"
+    },
+    "settings-gear": {
+      "fontCharacter": "\\E047"
+    },
+    "source-control": {
+      "fontCharacter": "\\E048"
+    },
+    "split-horizontal": {
+      "fontCharacter": "\\E049"
+    },
+    "split-vertical": {
+      "fontCharacter": "\\E04A"
+    },
+    "sync": {
+      "fontCharacter": "\\E04B"
+    },
+    "terminal": {
+      "fontCharacter": "\\E04C"
+    },
+    "trash": {
+      "fontCharacter": "\\E04D"
+    },
+    "warning": {
+      "fontCharacter": "\\E04E"
+    },
+    "whole-word": {
+      "fontCharacter": "\\E04F"
+    },
+    "word-wrap": {
+      "fontCharacter": "\\E050"
+    }
+  }
+}

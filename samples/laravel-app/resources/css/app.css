@@ -1,0 +1,13 @@
+:root {
+  --accent: #3574f0;
+}
+
+.orders > .order--cancelled {
+  color: var(--accent);
+  margin: 0 auto 12px;
+  font-family: 'JetBrains Mono', monospace;
+}
+
+@media (max-width: 640px) {
+  #orders-list { padding: 8px; }
+}
