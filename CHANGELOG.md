@@ -2,12 +2,12 @@
 
 ## 1.0.0 (2026-12-10)
 
-Primeira versão.
+First release.
 
-- Color themes **PhpStorm Look Dark** e **PhpStorm Look Light**, com a paleta do New UI: interface inteira, terminal com 16 cores ANSI, diff, peek view e tokens semânticos (Intelephense e TypeScript).
-- Ícones de arquivo do Material Icon Theme (mais de 1.200 tipos), com `vendor` e `node_modules` acinzentados como pasta excluída.
-- Ícones da interface com traço fino, no estilo do New UI.
-- Realce de Blade: diretivas `@...`, `{{ }}`, `{!! !!}` e `{{-- --}}`, com PHP dentro.
-- Keymap do PhpStorm para macOS e Windows/Linux (Shift Shift, Cmd+B, Alt+Enter, Cmd+Alt+L e outros).
-- Padrões de editor: JetBrains Mono 13px, sticky scroll, sem minimap, autosave ao trocar de foco, Cmd+clique vai para a definição.
-- Comandos **Aplicar tudo** e **Restaurar**, aviso de fonte faltando e guia de boas-vindas.
+- **PhpStorm Look Dark** and **PhpStorm Look Light** color themes with the New UI palette: the whole workbench, the terminal with 16 ANSI colors, diff, peek view and semantic tokens (Intelephense and TypeScript).
+- File icons from Material Icon Theme (over 1,200 file types), with `vendor` and `node_modules` greyed out as excluded folders.
+- Thin-stroke product icons in the New UI style.
+- Blade highlighting: `@...` directives, `{{ }}`, `{!! !!}` and `{{-- --}}`, with PHP inside.
+- PhpStorm keymap for macOS and Windows/Linux (Shift Shift, Cmd+B, Alt+Enter, Cmd+Alt+L and more).
+- Editor defaults: JetBrains Mono 13px, sticky scroll, no minimap, autosave on focus change, Cmd+click goes to definition.
+- **Apply all** and **Restore** commands, missing font warning and a welcome walkthrough.

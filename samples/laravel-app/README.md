@@ -1,8 +1,8 @@
-# Loja
+# Shop
 
-Exemplo **Laravel** para testar o `PhpStorm Look`.
+Sample **Laravel** app for testing `PhpStorm Look`.
 
 - [Docs](https://laravel.com/docs)
-- Rodar: `php artisan serve`
+- Run: `php artisan serve`
 
-> Arquivo de exemplo.
+> Sample file.

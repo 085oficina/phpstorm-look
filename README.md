@@ -5,63 +5,62 @@
 <h1 align="center">PhpStorm Look</h1>
 
 <p align="center">
-  O VS Code com cara, atalhos e jeito do PhpStorm.<br>
-  <sub>Inspirado no PhpStorm New UI. Extensão não oficial, sem nenhuma ligação com a JetBrains.</sub>
+  VS Code with the look, shortcuts and feel of PhpStorm.<br>
+  <sub>Inspired by the PhpStorm New UI. Unofficial extension, not affiliated with JetBrains.</sub>
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/VS_Code-1.146%2B-3574F0?style=flat&labelColor=2B2D30&color=3574F0" alt="VS Code 1.146+">
-  <img src="https://img.shields.io/badge/PHP-8.x_·_Blade-3574F0?style=flat&labelColor=2B2D30&color=3574F0" alt="PHP 8 e Blade">
-  <img src="https://img.shields.io/badge/Keymap-macOS_·_Windows_·_Linux-3574F0?style=flat&labelColor=2B2D30&color=3574F0" alt="Keymap para macOS, Windows e Linux">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-3574F0?style=flat&labelColor=2B2D30&color=3574F0" alt="Licença MIT"></a>
+  <img src="https://img.shields.io/badge/PHP-8.x_·_Blade-3574F0?style=flat&labelColor=2B2D30&color=3574F0" alt="PHP 8 and Blade">
+  <img src="https://img.shields.io/badge/Keymap-macOS_·_Windows_·_Linux-3574F0?style=flat&labelColor=2B2D30&color=3574F0" alt="Keymap for macOS, Windows and Linux">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-3574F0?style=flat&labelColor=2B2D30&color=3574F0" alt="MIT License"></a>
 </p>
-
 <p align="center">
-  <img src="media/demo.gif" alt="PhpStorm Look em uso: Shift Shift, Go to File, terminal no Alt+F12, Cmd+1 e troca entre Dark e Light">
+  <img src="media/demo.gif" alt="PhpStorm Look in action: Shift Shift, Go to File, terminal on Alt+F12, Cmd+1 and switching between Dark and Light">
 </p>
 
-<p align="center"><a href="media/demo.mp4">Vídeo em MP4 (1080p)</a></p>
+I spent years in PhpStorm. When I moved to VS Code, the missing features were not the problem. Muscle memory was: Shift Shift opened nothing, Cmd+B hid the sidebar, Alt+Enter did not do what I expected and the colors looked like they came from another planet.
 
-Passei anos no PhpStorm. Quando fui para o VS Code, o que mais incomodava não era a falta de recurso, era a memória muscular: Shift Shift não abria nada, Cmd+B escondia a barra lateral, Alt+Enter não fazia o que eu esperava e as cores pareciam de outro planeta.
+This extension fixes all of that in one package. Install it, pick Dark or Light and you are done: the same New UI colors, the same shortcuts, the same behavior.
 
-Esta extensão resolve isso num pacote só. Instala, escolhe Dark ou Light e pronto: mesmas cores do New UI, mesmos atalhos, mesmo comportamento.
+## Install
 
-## Instalar
-
-Procure **PhpStorm Look** na aba de extensões, ou:
+Search for **PhpStorm Look** in the Extensions view, or run:
 
 ```bash
 code --install-extension GabrielCordeiro.phpstorm-look
 ```
 
-Também dá para instalar o `.vsix` direto: **Extensões > ... > Install from VSIX**.
+You can also grab the `.vsix` from the [latest release](https://github.com/GabrielCordeiroBarrosoTeles/phpstorm-look/releases/latest) and use **Extensions > ... > Install from VSIX**.
 
-Na primeira vez aparece um aviso perguntando se você quer aplicar o visual. Clique em **Aplicar visual do PhpStorm**, escolha Dark ou Light e é isso. Se preferir depois, rode **PhpStorm Look: Aplicar tudo** na paleta de comandos.
+On first launch a notification asks whether you want to apply the look. Click **Aplicar visual do PhpStorm**, pick Dark or Light and that is it. To do it later, run **PhpStorm Look: Aplicar tudo** from the Command Palette.
 
-Mudou de ideia? **PhpStorm Look: Restaurar** volta exatamente os temas que você usava antes.
+Changed your mind? **PhpStorm Look: Restaurar** brings back exactly the themes you had before.
 
-## O que vem no pacote
+> The extension UI (notifications and command names) is in Portuguese for now. The README quotes the names exactly as they appear in VS Code.
+
+## What's in the box
 
 | | |
 |---|---|
-| **Color theme Dark e Light** | Paleta do New UI: editor `#1E1F22`, painéis `#2B2D30`, aba ativa com sublinhado azul `#3574F0`. Pinta a interface inteira, terminal com as 16 cores ANSI, diff, peek view, notificações e quick input. |
-| **Sintaxe de verdade** | Keyword laranja, string verde, `$variável` roxa, função azul, constante roxa em itálico, atributo PHP `#[...]` amarelado, PHPDoc em verde itálico. Testado em PHP, Blade, TS/JS, JSON, YAML, SQL, HTML, CSS e Markdown. |
-| **Tokens semânticos** | Funciona com Intelephense e TypeScript: classe, enum, método estático em itálico, propriedade, parâmetro e `$this`. |
-| **Blade** | `@extends`, `@section`, `@forelse` e as outras diretivas como keyword; `{{ }}` e `{!! !!}` com PHP colorido dentro; `{{-- --}}` como comentário. Sem instalar nada a mais. |
-| **Ícones de arquivo** | Os ícones do [Material Icon Theme](https://github.com/material-extensions/vscode-material-icon-theme), mais de 1.200 tipos. `vendor` e `node_modules` ficam acinzentados como pasta excluída no PhpStorm. |
-| **Ícones da interface** | Traço fino no estilo do New UI: explorer, busca, git, debug, extensões, setas, fechar e o resto. |
-| **Keymap do PhpStorm** | macOS e Windows/Linux, com `when` em cada atalho para não quebrar terminal, diff e quick input. |
-| **Comportamento** | JetBrains Mono 13px, sticky scroll como o header de método, sem minimap, autosave ao trocar de foco, Cmd+clique vai para a definição. |
+| **Dark and Light color themes** | The New UI palette: editor `#1E1F22`, panels `#2B2D30`, active tab with a blue `#3574F0` underline. Covers the whole workbench, the terminal with all 16 ANSI colors, diff, peek view, notifications and quick input. |
+| **Proper syntax colors** | Orange keywords, green strings, purple `$variables`, blue functions, purple italic constants, yellowish PHP `#[...]` attributes, green italic PHPDoc. Tested with PHP, Blade, TS/JS, JSON, YAML, SQL, HTML, CSS and Markdown. |
+| **Semantic tokens** | Works with Intelephense and TypeScript: classes, enums, italic static methods, properties, parameters and `$this`. |
+| **Blade** | `@extends`, `@section`, `@forelse` and every other directive colored as a keyword; `{{ }}` and `{!! !!}` with highlighted PHP inside; `{{-- --}}` as a comment. Nothing else to install. |
+| **File icons** | The [Material Icon Theme](https://github.com/material-extensions/vscode-material-icon-theme) icons, over 1,200 file types. `vendor` and `node_modules` are greyed out like excluded folders in PhpStorm. |
+| **Product icons** | Thin strokes in the New UI style: explorer, search, git, debug, extensions, chevrons, close and the rest. |
+| **PhpStorm keymap** | macOS and Windows/Linux, with a `when` clause on every shortcut so the terminal, diff and quick input keep working. |
+| **Behavior** | JetBrains Mono 13px, sticky scroll like the method header, no minimap, autosave on focus change, Cmd+click goes to definition. |
 
-## Galeria
+## Gallery
 
 | PHP | Blade |
 |---|---|
-| ![PHP no tema Dark](media/screenshots/dark-php.png) | ![Blade no tema Dark](media/screenshots/dark-blade.png) |
+| ![PHP in the Dark theme](media/screenshots/dark-php.png) | ![Blade in the Dark theme](media/screenshots/dark-blade.png) |
 
-| TypeScript | Enum PHP |
+| TypeScript | PHP enum |
 |---|---|
-| ![TypeScript no tema Dark](media/screenshots/dark-typescript.png) | ![Enum PHP no tema Dark](media/screenshots/dark-enum.png) |
+| ![TypeScript in the Dark theme](media/screenshots/dark-typescript.png) | ![PHP enum in the Dark theme](media/screenshots/dark-enum.png) |
 
 | Search Everywhere (Shift Shift) | Terminal (Alt+F12) |
 |---|---|
@@ -79,74 +78,74 @@ Mudou de ideia? **PhpStorm Look: Restaurar** volta exatamente os temas que você
 
 | PHP | Blade | TypeScript |
 |---|---|---|
-| ![PHP no tema Light](media/screenshots/light-php.png) | ![Blade no tema Light](media/screenshots/light-blade.png) | ![TypeScript no tema Light](media/screenshots/light-typescript.png) |
+| ![PHP in the Light theme](media/screenshots/light-php.png) | ![Blade in the Light theme](media/screenshots/light-blade.png) | ![TypeScript in the Light theme](media/screenshots/light-typescript.png) |
 
-## Atalhos
+## Shortcuts
 
-| Ação | macOS | Windows / Linux | Comando do VS Code |
+| Action | macOS | Windows / Linux | VS Code command |
 |---|---|---|---|
 | Search Everywhere | `Shift` `Shift` | `Shift` `Shift` | `workbench.action.quickOpen` |
 | Find Action | `Cmd+Shift+A` | `Ctrl+Shift+A` | `workbench.action.showCommands` |
-| Ir para classe (símbolo) | `Cmd+O` | `Ctrl+N` | `workbench.action.showAllSymbols` |
-| Ir para arquivo | `Cmd+Shift+O` | `Ctrl+Shift+N` | `workbench.action.quickOpen` |
-| Arquivos recentes | `Cmd+E` | `Ctrl+E` | `workbench.action.quickOpen` |
-| Ir para definição | `Cmd+B` ou `Cmd+clique` | `Ctrl+B` ou `Ctrl+clique` | `editor.action.revealDefinition` |
-| Ir para implementação | `Cmd+Alt+B` | `Ctrl+Alt+B` | `editor.action.goToImplementation` |
-| Referências | `Alt+F7` | `Alt+F7` | `references-view.findReferences` |
-| Renomear | `Shift+F6` | `Shift+F6` | `editor.action.rename` / `renameFile` |
-| Duplicar linha | `Cmd+D` | `Ctrl+D` | `editor.action.copyLinesDownAction` |
-| Próxima ocorrência (multicursor) | `Ctrl+G` | `Alt+J` | `editor.action.addSelectionToNextFindMatch` |
-| Ir para linha | `Cmd+L` | `Ctrl+G` (padrão) | `workbench.action.gotoLine` |
-| Apagar linha | `Cmd+Backspace` | `Ctrl+Y` | `editor.action.deleteLines` |
-| Comentário de linha | `Cmd+/` | `Ctrl+/` | `editor.action.commentLine` |
-| Comentário de bloco | `Cmd+Alt+/` | `Ctrl+Shift+/` | `editor.action.blockComment` |
-| Formatar | `Cmd+Alt+L` | `Ctrl+Alt+L` | `editor.action.formatDocument` / `formatSelection` |
-| Organizar imports | `Ctrl+Alt+O` | `Ctrl+Alt+O` | `editor.action.organizeImports` |
+| Go to class (symbol) | `Cmd+O` | `Ctrl+N` | `workbench.action.showAllSymbols` |
+| Go to file | `Cmd+Shift+O` | `Ctrl+Shift+N` | `workbench.action.quickOpen` |
+| Recent files | `Cmd+E` | `Ctrl+E` | `workbench.action.quickOpen` |
+| Go to definition | `Cmd+B` or `Cmd+click` | `Ctrl+B` or `Ctrl+click` | `editor.action.revealDefinition` |
+| Go to implementation | `Cmd+Alt+B` | `Ctrl+Alt+B` | `editor.action.goToImplementation` |
+| Find usages | `Alt+F7` | `Alt+F7` | `references-view.findReferences` |
+| Rename | `Shift+F6` | `Shift+F6` | `editor.action.rename` / `renameFile` |
+| Duplicate line | `Cmd+D` | `Ctrl+D` | `editor.action.copyLinesDownAction` |
+| Next occurrence (multi-cursor) | `Ctrl+G` | `Alt+J` | `editor.action.addSelectionToNextFindMatch` |
+| Go to line | `Cmd+L` | `Ctrl+G` (default) | `workbench.action.gotoLine` |
+| Delete line | `Cmd+Backspace` | `Ctrl+Y` | `editor.action.deleteLines` |
+| Line comment | `Cmd+/` | `Ctrl+/` | `editor.action.commentLine` |
+| Block comment | `Cmd+Alt+/` | `Ctrl+Shift+/` | `editor.action.blockComment` |
+| Reformat code | `Cmd+Alt+L` | `Ctrl+Alt+L` | `editor.action.formatDocument` / `formatSelection` |
+| Optimize imports | `Ctrl+Alt+O` | `Ctrl+Alt+O` | `editor.action.organizeImports` |
 | Quick fix | `Alt+Enter` | `Alt+Enter` | `editor.action.quickFix` |
-| Gerar (no editor) | `Cmd+N` | `Alt+Insert` | `editor.action.sourceAction` |
-| Novo arquivo (no Project) | `Cmd+N` | `Alt+Insert` | `explorer.newFile` |
-| Estrutura do arquivo | `Cmd+F12` | `Ctrl+F12` | `workbench.action.gotoSymbol` |
-| Abrir/fechar Project | `Cmd+1` | `Alt+1` | `workbench.view.explorer` / `closeSidebar` |
+| Generate (in the editor) | `Cmd+N` | `Alt+Insert` | `editor.action.sourceAction` |
+| New file (in Project) | `Cmd+N` | `Alt+Insert` | `explorer.newFile` |
+| File structure | `Cmd+F12` | `Ctrl+F12` | `workbench.action.gotoSymbol` |
+| Toggle Project | `Cmd+1` | `Alt+1` | `workbench.view.explorer` / `closeSidebar` |
 | Terminal | `Alt+F12` | `Alt+F12` | `workbench.action.terminal.toggleTerminal` |
 | Commit | `Cmd+K` | `Ctrl+K` | `workbench.view.scm` |
 | Push | `Cmd+Shift+K` | `Ctrl+Shift+K` | `git.push` |
-| Pull (Update Project) | `Cmd+T` | `Ctrl+T` | `git.pull` |
-| Rodar | `Ctrl+R` | `Shift+F10` | `workbench.action.debug.run` |
+| Update Project (pull) | `Cmd+T` | `Ctrl+T` | `git.pull` |
+| Run | `Ctrl+R` | `Shift+F10` | `workbench.action.debug.run` |
 | Debug | `Ctrl+D` | `Shift+F9` | `workbench.action.debug.start` |
-| Buscar no projeto | `Cmd+Shift+F` | `Ctrl+Shift+F` | `workbench.action.findInFiles` |
-| Substituir no projeto | `Cmd+Shift+R` | `Ctrl+Shift+R` | `workbench.action.replaceInFiles` |
-| Expandir / reduzir seleção | `Alt+↑` / `Alt+↓` | `Alt+↑` / `Alt+↓` | `editor.action.smartSelect.expand` / `shrink` |
-| Mover instrução | `Cmd+Shift+↑` / `↓` | `Ctrl+Shift+↑` / `↓` | `editor.action.moveLinesUpAction` / `Down` |
-| Mover linha | `Alt+Shift+↑` / `↓` | `Alt+Shift+↑` / `↓` | `editor.action.moveLinesUpAction` / `Down` |
+| Find in files | `Cmd+Shift+F` | `Ctrl+Shift+F` | `workbench.action.findInFiles` |
+| Replace in files | `Cmd+Shift+R` | `Ctrl+Shift+R` | `workbench.action.replaceInFiles` |
+| Extend / shrink selection | `Alt+↑` / `Alt+↓` | `Alt+↑` / `Alt+↓` | `editor.action.smartSelect.expand` / `shrink` |
+| Move statement | `Cmd+Shift+↑` / `↓` | `Ctrl+Shift+↑` / `↓` | `editor.action.moveLinesUpAction` / `Down` |
+| Move line | `Alt+Shift+↑` / `↓` | `Alt+Shift+↑` / `↓` | `editor.action.moveLinesUpAction` / `Down` |
 
-Os atalhos de editor só valem com o foco no editor (`editorTextFocus`). Os que conflitam com o shell, como `Ctrl+R`, `Ctrl+D`, `Ctrl+E`, `Ctrl+N` e `Ctrl+Y`, têm `!terminalFocus`: dentro do terminal eles continuam indo para o shell.
+Editor shortcuts only fire when the editor has focus (`editorTextFocus`). The ones that clash with the shell, like `Ctrl+R`, `Ctrl+D`, `Ctrl+E`, `Ctrl+N` and `Ctrl+Y`, carry `!terminalFocus`: inside the terminal they still go to the shell.
 
-### Conflitos conhecidos
+### Known conflicts
 
-| Atalho | O que o VS Code fazia | Como recuperar |
+| Shortcut | What VS Code used to do | How to get it back |
 |---|---|---|
-| `Cmd+K` / `Ctrl+K` | Início dos acordes (`Cmd+K Cmd+S`, `Cmd+K Cmd+T`...) | Desligue `phpstormLook.keymap.vcsShortcuts` nas configurações. Ele também desliga push e pull. |
-| `Cmd+T` / `Ctrl+T` | Ir para símbolo no workspace | Use `Cmd+O` / `Ctrl+N`, que agora fazem isso. |
-| `Cmd+B` / `Ctrl+B` | Mostrar/esconder barra lateral | Use `Cmd+1` / `Alt+1`. Fora do editor o `Cmd+B` continua igual. |
-| `Cmd+D` (macOS) | Adicionar próxima ocorrência | Agora é `Ctrl+G`, como no PhpStorm. |
-| `Cmd+O` (macOS) | Abrir arquivo do disco | Use **File > Open** ou `Cmd+Shift+O` para arquivo do projeto. |
-| `Cmd+Shift+O` (macOS) | Símbolo no arquivo | Agora é `Cmd+F12`. |
-| `Cmd+Shift+R` (macOS) | Menu de refactor | O mesmo menu aparece no `Alt+Enter` e no clique direito > Refactor. |
-| `Cmd+L` (macOS) | Selecionar linha | Clique no número da linha ou use `Cmd+Shift+→` a partir do começo. |
-| `Ctrl+R` (macOS) | Abrir recentes | Agora roda o projeto; recentes estão em `Cmd+E`. |
-| `Ctrl+D` (macOS) | Apagar caractere à direita (estilo Emacs) | Agora inicia o debug; use `Fn+Backspace`. |
-| `Ctrl+Y` (Windows/Linux) | Refazer | Use `Ctrl+Shift+Z`. |
-| `Ctrl+Shift+K` (Windows/Linux) | Apagar linha | Use `Ctrl+Y`, como no PhpStorm. |
-| `Ctrl+N` (Windows/Linux) | Novo arquivo | Use `Alt+Insert` no Project. |
-| `Alt+Shift+↑/↓` (Windows/Linux) | Copiar linha para cima/baixo | Use `Ctrl+D`. |
-| `Alt+↑/↓` | Mover linha | Agora é `Alt+Shift+↑/↓`. |
-| `Ctrl+Alt+L` (Linux) | Bloquear a tela em alguns ambientes | Troque o atalho do sistema ou remapeie no VS Code. |
+| `Cmd+K` / `Ctrl+K` | Starts chords (`Cmd+K Cmd+S`, `Cmd+K Cmd+T`...) | Turn off `phpstormLook.keymap.vcsShortcuts` in Settings. It also turns off push and pull. |
+| `Cmd+T` / `Ctrl+T` | Go to symbol in workspace | Use `Cmd+O` / `Ctrl+N`, which do that now. |
+| `Cmd+B` / `Ctrl+B` | Toggle sidebar | Use `Cmd+1` / `Alt+1`. Outside the editor `Cmd+B` still works as before. |
+| `Cmd+D` (macOS) | Add next occurrence | Now `Ctrl+G`, like in PhpStorm. |
+| `Cmd+O` (macOS) | Open file from disk | Use **File > Open**, or `Cmd+Shift+O` for project files. |
+| `Cmd+Shift+O` (macOS) | Go to symbol in file | Now `Cmd+F12`. |
+| `Cmd+Shift+R` (macOS) | Refactor menu | The same menu is on `Alt+Enter` and right click > Refactor. |
+| `Cmd+L` (macOS) | Select line | Click the line number, or `Cmd+Shift+→` from the start of the line. |
+| `Ctrl+R` (macOS) | Open recent | Now runs the project; recent files are on `Cmd+E`. |
+| `Ctrl+D` (macOS) | Delete right (Emacs style) | Now starts debugging; use `Fn+Backspace`. |
+| `Ctrl+Y` (Windows/Linux) | Redo | Use `Ctrl+Shift+Z`. |
+| `Ctrl+Shift+K` (Windows/Linux) | Delete line | Use `Ctrl+Y`, like in PhpStorm. |
+| `Ctrl+N` (Windows/Linux) | New file | Use `Alt+Insert` in Project. |
+| `Alt+Shift+↑/↓` (Windows/Linux) | Copy line up/down | Use `Ctrl+D`. |
+| `Alt+↑/↓` | Move line | Now `Alt+Shift+↑/↓`. |
+| `Ctrl+Alt+L` (Linux) | Locks the screen on some desktops | Change the system shortcut or remap it in VS Code. |
 
-Qualquer atalho pode ser trocado em **Preferences > Keyboard Shortcuts** (busque por `phpstormLook` ou pelo comando).
+Any shortcut can be changed in **Preferences > Keyboard Shortcuts** (search for `phpstormLook` or the command).
 
-## Configurações que a extensão muda
+## Settings the extension changes
 
-Tudo via `configurationDefaults`: a extensão só muda o **padrão**. Nada é escrito no seu `settings.json`, e o que você já configurou continua valendo.
+Everything goes through `configurationDefaults`: the extension only changes the **defaults**. Nothing is written to your `settings.json`, and whatever you already set keeps winning.
 
 ```jsonc
 {
@@ -154,86 +153,86 @@ Tudo via `configurationDefaults`: a extensão só muda o **padrão**. Nada é es
   "editor.fontLigatures": true,
   "editor.fontSize": 13,
   "editor.lineHeight": 1.5,
-  "editor.multiCursorModifier": "alt",      // Cmd+clique vai para a definição
+  "editor.multiCursorModifier": "alt",      // Cmd+click goes to definition
   "editor.minimap.enabled": false,
   "editor.renderLineHighlight": "all",
   "editor.guides.indentation": true,
   "editor.guides.highlightActiveIndentation": false,
   "editor.guides.bracketPairs": false,
-  "editor.stickyScroll.enabled": true,      // header de método fixo, como no PhpStorm
-  "editor.formatOnSave": false,             // você decide
+  "editor.stickyScroll.enabled": true,      // pinned method header, like PhpStorm
+  "editor.formatOnSave": false,             // your call
   "breadcrumbs.enabled": true,
   "workbench.tree.indent": 16,
   "workbench.tree.renderIndentGuides": "none",
   "explorer.compactFolders": false,
-  "files.autoSave": "onFocusChange"         // o PhpStorm salva sozinho
+  "files.autoSave": "onFocusChange"         // PhpStorm saves on its own
 }
 ```
 
-Os temas (color, ícones de arquivo e ícones da interface) só mudam quando você pede, pelo aviso inicial ou por **PhpStorm Look: Aplicar tudo**.
+The themes (color, file icons and product icons) only change when you ask, through the first-run notification or **PhpStorm Look: Aplicar tudo**.
 
-## Comandos
+## Commands
 
-| Comando | O que faz |
+| Command | What it does |
 |---|---|
-| **PhpStorm Look: Aplicar tudo** | Pergunta Dark ou Light e ativa os três temas de uma vez, no escopo Global. Guarda os temas anteriores. |
-| **PhpStorm Look: Restaurar** | Volta os temas que estavam antes de aplicar. |
-| **PhpStorm Look: Verificar fonte JetBrains Mono** | Diz se a fonte está instalada e mostra o link para baixar. |
-| **PhpStorm Look: Abrir guia de boas-vindas** | Abre o passo a passo na tela de boas-vindas do VS Code. |
+| **PhpStorm Look: Aplicar tudo** (Apply all) | Asks Dark or Light and turns on all three themes at once, in the Global scope. Remembers your previous themes. |
+| **PhpStorm Look: Restaurar** (Restore) | Brings back the themes you had before applying. |
+| **PhpStorm Look: Verificar fonte JetBrains Mono** (Check font) | Tells you whether the font is installed and shows the download link. |
+| **PhpStorm Look: Abrir guia de boas-vindas** (Open walkthrough) | Opens the step-by-step guide on the VS Code Welcome page. |
 
-## PHP como no PhpStorm
+## PHP like in PhpStorm
 
-A extensão não força nenhuma dependência, mas recomenda duas:
+The extension does not force any dependency, but it recommends two:
 
-- **[Intelephense](https://marketplace.visualstudio.com/items?itemName=bmewburn.vscode-intelephense-client)**: autocomplete, ir para definição, referências, renomear e diagnóstico. É o que deixa o `Cmd+B`, o `Alt+F7` e o `Shift+F6` úteis em PHP.
-- **[PHP Debug](https://marketplace.visualstudio.com/items?itemName=xdebug.php-debug)**: debug com Xdebug, usando o `Ctrl+D` / `Shift+F9`.
+- **[Intelephense](https://marketplace.visualstudio.com/items?itemName=bmewburn.vscode-intelephense-client)**: completion, go to definition, find usages, rename and diagnostics. It is what makes `Cmd+B`, `Alt+F7` and `Shift+F6` useful in PHP.
+- **[PHP Debug](https://marketplace.visualstudio.com/items?itemName=xdebug.php-debug)**: Xdebug debugging, on `Ctrl+D` / `Shift+F9`.
 
-**Desative o PHP Language Features nativo** quando usar o Intelephense. O VS Code já vem com um suporte básico de PHP que mostra sugestões e diagnósticos próprios; com os dois ligados aparecem sugestões duplicadas e avisos repetidos. Em Extensões, busque `@builtin php` e desabilite **PHP Language Features**. O realce de sintaxe (PHP Language Basics) continua.
+**Disable the built-in PHP Language Features** when using Intelephense. VS Code ships basic PHP support with its own suggestions and diagnostics; with both on you get duplicated suggestions and repeated warnings. In Extensions, search `@builtin php` and disable **PHP Language Features**. Syntax highlighting (PHP Language Basics) stays.
 
-## Limitações
+## Limitations
 
-O VS Code não é o PhpStorm, e algumas coisas não dá para copiar:
+VS Code is not PhpStorm, and some things cannot be copied:
 
-- **Refactorings do PhpStorm** (extrair método, mudar assinatura, inline, mover classe) não existem no VS Code. O `Alt+Enter` mostra o que o Intelephense e o TypeScript oferecem, que é bem menos.
-- **Shift Shift** abre o Quick Open, que busca arquivos (e símbolos com `#`, comandos com `>`). Não busca ações, classes e arquivos juntos numa lista só como o Search Everywhere.
-- **Cmd+O (classes)** usa a busca de símbolos do workspace: depende do language server. Em PHP precisa do Intelephense.
-- **Mover instrução** (`Cmd+Shift+↑/↓`) move linhas, não blocos sintáticos inteiros.
-- **Commit (`Cmd+K`)** abre o painel de Source Control. Não existe o diálogo de commit com checklist e análise de código.
-- **Botão de fechar na aba**: o VS Code sempre mostra o botão na aba ativa e só no hover nas outras. Não dá para esconder só na ativa.
-- **Fonte**: a extensão não instala a JetBrains Mono. Ela avisa e mostra o link.
-- **Tool windows** (Database, HTTP Client, Services) não têm equivalente direto.
+- **PhpStorm refactorings** (extract method, change signature, inline, move class) do not exist in VS Code. `Alt+Enter` shows what Intelephense and TypeScript offer, which is a lot less.
+- **Shift Shift** opens Quick Open, which searches files (symbols with `#`, commands with `>`). It does not mix actions, classes and files in one list like Search Everywhere.
+- **Cmd+O (classes)** uses workspace symbol search, so it depends on the language server. For PHP you need Intelephense.
+- **Move statement** (`Cmd+Shift+↑/↓`) moves lines, not whole syntax blocks.
+- **Commit (`Cmd+K`)** opens the Source Control view. There is no commit dialog with a checklist and code analysis.
+- **Tab close button**: VS Code always shows it on the active tab and on hover for the others. It cannot be hidden on the active tab only.
+- **Font**: the extension does not install JetBrains Mono. It warns you and shows the link.
+- **Tool windows** (Database, HTTP Client, Services) have no direct equivalent.
 
-## Desenvolvimento
+## Development
 
 ```bash
 npm install
-npm run build:assets   # regera temas, ícones de arquivo e a fonte dos ícones da interface
-npm test               # compila, roda o lint e os testes dentro do VS Code
-npm run package        # gera o .vsix
+npm run build:assets   # rebuilds color themes, file icons and the product icon font
+npm test               # compiles, lints and runs the tests inside VS Code
+npm run package        # builds the .vsix
 ```
 
-- `scripts/palettes.mjs` tem as duas paletas; `scripts/build-themes.mjs` gera os color themes a partir delas.
-- `scripts/build-file-icons.mjs` copia os ícones do Material Icon Theme instalado na sua máquina (ou de `MATERIAL_ICON_THEME_DIR`) e reaproveita o mapeamento dele.
-- `scripts/build-product-icons.py` transforma os SVGs de `icons/product/svg/` numa fonte `.woff` (precisa de `pip install picosvg fonttools` num venv em `.venv`).
-- `samples/laravel-app` é o projeto de exemplo usado nos testes e nos prints. Abra a pasta da extensão no VS Code e aperte `F5`.
+- `scripts/palettes.mjs` holds both palettes; `scripts/build-themes.mjs` generates the color themes from them.
+- `scripts/build-file-icons.mjs` copies the icons from the Material Icon Theme installed on your machine (or from `MATERIAL_ICON_THEME_DIR`) and reuses its mapping.
+- `scripts/build-product-icons.py` turns the SVGs in `icons/product/svg/` into a `.woff` font (needs `pip install picosvg fonttools` in a `.venv`).
+- `samples/laravel-app` is the sample project used by the tests and the screenshots. Open the extension folder in VS Code and press `F5`.
 
-Achou cor estranha em alguma linguagem? [Abre uma issue](https://github.com/GabrielCordeiroBarrosoTeles/phpstorm-look/issues) com print que eu ajusto.
+Found a weird color in some language? [Open an issue](https://github.com/GabrielCordeiroBarrosoTeles/phpstorm-look/issues) with a screenshot and I will fix it.
 
-## Créditos e licenças
+## Credits and licenses
 
-- **Ícones de arquivo**: [Material Icon Theme](https://github.com/material-extensions/vscode-material-icon-theme), Copyright (c) 2025 Material Extensions, licença MIT. A licença original vai junto em `icons/file/material/LICENSE.txt`.
-- **Ícones da interface**: desenho próprio.
-- **JetBrains Mono**: fonte da JetBrains sob a SIL Open Font License 1.1. A extensão só aponta para ela, não a distribui.
-- **PhpStorm** e **JetBrains** são marcas da JetBrains s.r.o. Esta extensão é um projeto independente, inspirado no visual do PhpStorm, e não é oficial, nem endossada ou mantida pela JetBrains. Nenhum arquivo da JetBrains foi copiado.
+- **File icons**: [Material Icon Theme](https://github.com/material-extensions/vscode-material-icon-theme), Copyright (c) 2025 Material Extensions, MIT License. The original license ships in `icons/file/material/LICENSE.txt`.
+- **Product icons**: original design.
+- **JetBrains Mono**: a JetBrains font under the SIL Open Font License 1.1. The extension only links to it and does not distribute it.
+- **PhpStorm** and **JetBrains** are trademarks of JetBrains s.r.o. This extension is an independent project inspired by the PhpStorm look. It is not official, nor endorsed or maintained by JetBrains. No JetBrains files were copied.
 
-## Apoiar
+## Support
 
-Se a extensão te poupou umas horas de memória muscular e quiser pagar um café: [GitHub Sponsors](https://github.com/sponsors/GabrielCordeiroBarrosoTeles) ou PIX pelo QR code.
+If the extension saved you a few hours of muscle memory and you want to buy me a coffee: [GitHub Sponsors](https://github.com/sponsors/GabrielCordeiroBarrosoTeles), or PIX (Brazil) with the QR code.
 
-<img src="media/pix-card.png" width="200" alt="QR code PIX">
+<img src="media/pix-card.png" width="200" alt="PIX QR code">
 
-Do mesmo autor: [Caret Midnight](https://marketplace.visualstudio.com/items?itemName=GabrielCordeiro.caret-midnight), tema escuro quase preto com um azul só para destaque.
+Also by me: [Caret Midnight](https://marketplace.visualstudio.com/items?itemName=GabrielCordeiro.caret-midnight), an almost-black dark theme with a single blue accent.
 
-## Licença
+## License
 
 [MIT](LICENSE)
