@@ -10,6 +10,8 @@
 </p>
 
 <p align="center">
+  <a href="https://marketplace.visualstudio.com/items?itemName=GabrielCordeiro.phpstorm-look"><img src="https://vsmarketplacebadges.dev/version-short/GabrielCordeiro.phpstorm-look.svg?label=Marketplace&labelColor=2B2D30&color=3574F0" alt="VS Code Marketplace version"></a>
+  <a href="https://marketplace.visualstudio.com/items?itemName=GabrielCordeiro.phpstorm-look"><img src="https://vsmarketplacebadges.dev/installs-short/GabrielCordeiro.phpstorm-look.svg?label=Installs&labelColor=2B2D30&color=3574F0" alt="Installs"></a>
   <img src="https://img.shields.io/badge/VS_Code-1.146%2B-3574F0?style=flat&labelColor=2B2D30&color=3574F0" alt="VS Code 1.146+">
   <img src="https://img.shields.io/badge/PHP-8.x_·_Blade-3574F0?style=flat&labelColor=2B2D30&color=3574F0" alt="PHP 8 and Blade">
   <img src="https://img.shields.io/badge/Keymap-macOS_·_Windows_·_Linux-3574F0?style=flat&labelColor=2B2D30&color=3574F0" alt="Keymap for macOS, Windows and Linux">
@@ -25,7 +27,7 @@ This extension fixes all of that in one package. Install it, pick Dark or Light 
 
 ## Install
 
-Search for **PhpStorm Look** in the Extensions view, or run:
+Install it from the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=GabrielCordeiro.phpstorm-look), search for **PhpStorm Look** in the Extensions view, or run:
 
 ```bash
 code --install-extension GabrielCordeiro.phpstorm-look
