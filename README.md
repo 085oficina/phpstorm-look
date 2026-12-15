@@ -220,7 +220,7 @@ npm run package        # builds the .vsix
 
 Found a weird color in some language? [Open an issue](https://github.com/GabrielCordeiroBarrosoTeles/phpstorm-look/issues) with a screenshot and I will fix it.
 
-Questions, ideas or a setup to show off? Join the conversation in the [085 Discussions](https://github.com/085oficina/.github/discussions/5).
+Questions, ideas or a setup to show off? Join the conversation in the [085 Discussions](https://github.com/orgs/085oficina/discussions/5).
 
 ## Credits and licenses
 
